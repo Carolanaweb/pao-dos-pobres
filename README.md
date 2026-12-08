@@ -118,7 +118,7 @@ Extensões que usamos neste curso:
 | `extension=bz2` | Arquivos compactados `.bz2` |
 | `extension=ftp` | Enviar arquivos por FTP |
 
-Depois de mexer no `php.ini`, **reinicie o Apache** no XAMPP (Stop e Start)
+Depois de mexer no `php.ini`, **reinicie o Apache** no XAMPP (Stop e Start).
 
 Para conferir quais estão ligadas, rode no terminal:
 
